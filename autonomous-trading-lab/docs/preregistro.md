@@ -19,3 +19,9 @@ Escrito y commiteado ANTES de descargar precios y ver resultados. Lo que se camb
 | B0 | Referencia | BTC comprado, misma volatilidad objetivo |
 
 **Criterio.** Son 5 ensayos: Sharpe deflactado (Bailey y López de Prado) con N=5. Pasa a paper trading solo si en exploración: Sharpe neto > 0 con costos 2x, DSR >= 0,95 y Sharpe del holdout > 0. No se optimiza ningún parámetro.
+
+## Desvíos (agregado después de ver resultados)
+
+- S3: comisión al contado de 10 pb en vez de 5, por tarifa real. Cada pata usa 0,75x del capital, no la volatilidad objetivo: con su volatilidad cercana a 2%, el objetivo de 20% habría exigido apalancarla al máximo.
+- El DSR con dispersión entre estrategias muy distintas resulta demasiado exigente. Se informa también contra la dispersión nula (`results/robustez.json`). La conclusión no cambia: S2 obtiene 0,61 y S3 falla en la reserva.
+- La grilla de 24 variantes y las pruebas sin mejores días son posteriores. No deciden nada.

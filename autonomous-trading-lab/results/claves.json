@@ -1,0 +1,15 @@
+{
+ "multiplo_anual_20_semanal": 13104.63093600307,
+ "crecimiento_log": 9.480720953285639,
+ "sharpe_min_kelly": 4.354473780673306,
+ "sharpe_min_medio_kelly": 5.028113218901802,
+ "anios_para_validar": {
+  "0.5": 10.82278404,
+  "1": 2.70569601,
+  "1.5": 1.20253156,
+  "2": 0.6764240025,
+  "3": 0.30063289
+ },
+ "sharpe_min_detectable_4_semanas": 5.930771293010716,
+ "sharpe_min_detectable_90_dias": 3.312567053660952
+}

@@ -1,0 +1,39 @@
+# Política de riesgo. La edita una persona. El motor la lee al arrancar, verifica su hash y no puede escribirla.
+version = "0.1.0"
+estado = "borrador"            # el motor solo arranca en vivo con "firmada"
+
+[capital]
+aislado_usd = 1000             # subcuenta exclusiva; nunca se recarga en forma automática
+retiros = "prohibidos"         # el arranque falla si la clave tiene permiso de retiro o transferencia
+margen = "aislado"             # nunca margen cruzado con otros fondos
+
+[exposicion]
+bruto_max = 1.0                # veces el capital; 1.5 recién después de G4
+por_instrumento_max = 0.35     # solo BTC y ETH
+por_altcoin_long_max = 0.15
+por_altcoin_short_max = 0.05   # XRP subió 73% el 13/7/2023 y MYX 298% el 8/9/2025
+vol_objetivo_anual = 0.20
+apalancamiento_exchange = 2    # tope configurado también en el exchange
+distancia_liquidacion_min = 0.35   # si un movimiento de 35% liquida, la orden se rechaza
+funding_adverso_max_anual = 0.30
+
+[cortes]                       # siempre reducen; reabrir los dos últimos exige a una persona
+perdida_diaria = 0.03          # cerrar y esperar a las 00:00 UTC
+perdida_semanal = 0.07         # cerrar y esperar al lunes
+caida_reduce = 0.12            # desde el máximo: mitad de riesgo
+caida_mata = 0.25              # desde el máximo: cerrar todo, exige rearmado manual
+capital_minimo_usd = 600       # fin del experimento
+
+[orden]
+nocional_max_usd = 350
+por_minuto_max = 6
+por_dia_max = 40
+desvio_precio_max = 0.005      # contra el medio del libro
+dato_viejo_max_seg = 5
+reloj_desvio_max_ms = 500
+
+[watchdog]
+latido_seg = 15
+cancelar_todo_seg = 60         # contador en el exchange, si existe
+cerrar_todo_seg = 300
+desconexion_humana_max_dias = 7    # sin confirmación de una persona, el motor cierra y espera

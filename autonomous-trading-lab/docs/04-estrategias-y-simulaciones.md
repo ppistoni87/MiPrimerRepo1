@@ -25,6 +25,8 @@ Datos reales: 924 perpetuos de Binance, incluidos deslistados, con funding, del 
 - **S1 es ruido.** Con un día de demora cambia de 0,07 a 0,57. Perdió 24% en un día con exposición de 1x, por un corto en XRP.
 - **Comprar BTC le ganó a casi todo hasta 2024** y perdió después. Cualquier estrategia futura se compara contra eso.
 
+> Las dos hipótesis nuevas de abajo ya se probaron: [menor pérdida](07-menor-perdida.md).
+
 ## Catálogo de candidatas
 
 Evidencia y enlaces en el [anexo C](anexos/C-estrategias.md).

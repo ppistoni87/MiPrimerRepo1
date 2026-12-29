@@ -19,6 +19,8 @@ No incluye: Claude Max (USD 100, ya contratado), comisiones, funding, costo de e
 
 ## Regla de cierre
 
+> **Actualización del 29/12/2026:** la condición 1 ya se cumplió. Ver [menor pérdida](07-menor-perdida.md). E1-T2 a E1-T5 están hechas; E2 en adelante queda en pausa.
+
 El experimento se cierra si pasa cualquiera de estas cosas:
 
 1. Tres hipótesis nuevas preregistradas sin pasar G1 y G2.

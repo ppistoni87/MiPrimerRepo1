@@ -1,3 +1,5 @@
+> Investigación de un subagente, sin editar. El presupuesto final está en docs/05-presupuesto-y-roadmap.md.
+
 # Capa agéntica y tecnológica: hallazgos verificados al 2026-12-29
 
 **Etiquetas.** [Leído]: abrí la fuente. [Snippet]: solo vi el resumen del buscador; el sitio estaba bloqueado o no lo abrí. [Medido]: lo ejecuté acá. [Inferencia]: juicio propio. [No verificado]: sin fuente.

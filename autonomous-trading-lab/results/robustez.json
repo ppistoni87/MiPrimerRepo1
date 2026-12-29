@@ -80,6 +80,15 @@
    "10": 0.23607902684373203
   }
  },
+ "sharpe_holdout_recorte_simetrico_10": {
+  "S1 tendencia": 0.6262161668230524,
+  "S2 momentum transversal": 1.234613466886362,
+  "S3 carry funding": -0.6927874098668159,
+  "S4 reversión 1d": -2.1578931179434635,
+  "S5 tendencia intradía": -3.5660730541292076,
+  "B0 BTC vol-target": -0.7127632124443622
+ },
+ "s2_holdout_sin_MYX": 0.9837691059711563,
  "pbo_tendencia_24_variantes": 0.23015873015873015,
  "mejor_variante": {
   "ventanas": "(14, 28)",

@@ -1,3 +1,5 @@
+> Investigación de un subagente, sin editar. La recomendación final está en docs/03-brokers-y-fondeo.md. Este anexo mira solo brokers tradicionales y por eso recomienda IBKR.
+
 # Brokers regulados para trading algorítmico con USD 1.000 (persona física, residente fiscal argentino)
 
 Consulta: 2026-12-29. Solo lectura; no se abrieron cuentas ni se completaron formularios.

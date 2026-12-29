@@ -14,10 +14,14 @@ res["psr_holdout"] = {k: psr(HO[k].values) for k in A}
 # 2. Concentración: sin los mejores días
 res["sharpe_holdout_sin_mejores"] = {k: {n: sharpe(HO[k].drop(HO[k].nlargest(n).index)) for n in (0, 1, 10)} for k in A}
 res["sharpe_total_sin_mejores"] = {k: {n: sharpe(A[k].drop(A[k].nlargest(n).index)) for n in (0, 1, 10)} for k in A}
+trim = lambda x, n=10: x.drop(x.nlargest(n).index.union(x.nsmallest(n).index))  # simétrico: quitar solo los mejores sesga hacia abajo
+res["sharpe_holdout_recorte_simetrico_10"] = {k: sharpe(trim(HO[k])) for k in A}
 # 3. PBO: qué pasa si un agente "optimiza" la tendencia sobre 24 ventanas
-S = Sim(*load(d)); looks = [(a,) for a in (3, 5, 7, 10, 14, 21, 28, 42, 56, 90)] + [(a, b) for a in (3, 7, 14, 21) for b in (28, 56, 90)] + [(7, 28, 90), (5, 21, 60)]
+D = load(d); S = Sim(*D); X = Sim(*[x.drop(columns="MYXUSDT") for x in D]); m = X.run(X.s2)[0]
+res["s2_holdout_sin_MYX"] = sharpe(m[m.index >= cut])
+looks = [(a,) for a in (3, 5, 7, 10, 14, 21, 28, 42, 56, 90)] + [(a, b) for a in (3, 7, 14, 21) for b in (28, 56, 90)] + [(7, 28, 90), (5, 21, 60)]
 G = pd.DataFrame({str(l): S.run(lambda t, l=l: S.s1(t, l))[0] for l in looks}); ge, gh = G[G.index < cut], G[G.index >= cut]
-se = ge.apply(sharpe); b = se.idxmax(); res["pbo_tendencia_24_variantes"] = pbo(ge.values)
+se = ge.apply(sharpe); b = se.idxmax(); se.rename("sharpe").to_csv(out / "tendencia_24_variantes.csv", float_format="%.4f"); res["pbo_tendencia_24_variantes"] = pbo(ge.values)
 res["mejor_variante"] = dict(ventanas=b, sharpe_exploracion=se[b], sharpe_holdout=sharpe(gh[b]), puesto_en_holdout=int(gh.apply(sharpe).rank(ascending=False)[b]), mediana_exploracion=se.median())
 # 4. Bootstrap a 1 año del mejor candidato y de una cartera, con recorte del 50% al retorno medio
 rows = []

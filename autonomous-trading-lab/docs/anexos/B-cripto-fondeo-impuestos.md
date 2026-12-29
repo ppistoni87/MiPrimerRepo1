@@ -1,3 +1,5 @@
+> Investigación de un subagente, sin editar. La recomendación final está en docs/03-brokers-y-fondeo.md.
+
 # Exchanges cripto, fondeo e impuestos para un residente argentino con USD 1.000
 
 Fecha de consulta de todas las fuentes: 2026-12-29.

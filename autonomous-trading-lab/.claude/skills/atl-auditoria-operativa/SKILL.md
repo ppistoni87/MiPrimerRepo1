@@ -1,8 +1,10 @@
 ---
 name: atl-auditoria-operativa
-description: Audita la operación diaria del motor desde una copia de solo lectura del libro y redacta el reporte. Usar en la corrida diaria, después de un corte o cuando algo no concilia.
+description: Interpreta el informe diario de conciliación del motor y redacta el reporte. Usar en la corrida diaria, después de un corte o cuando algo no concilia.
 ---
 # Auditoría operativa diaria
+
+Los cálculos ya vienen hechos por `engine/audit.py` en `audit_report.json`. Verificar que cada campo exista; si falta uno, `pedir_pausa`.
 
 1. **Integridad.** La cadena de hashes del libro valida. Si no, `pedir_pausa`.
 2. **Conciliación.** Posiciones, efectivo y órdenes del libro contra el exchange. Diferencia tolerada: 0 unidades, 0,1% del efectivo.

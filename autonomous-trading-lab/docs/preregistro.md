@@ -24,4 +24,7 @@ Escrito y commiteado ANTES de descargar precios y ver resultados. Lo que se camb
 
 - S3: comisión al contado de 10 pb en vez de 5, por tarifa real. Cada pata usa 0,75x del capital, no la volatilidad objetivo: con su volatilidad cercana a 2%, el objetivo de 20% habría exigido apalancarla al máximo.
 - El DSR con dispersión entre estrategias muy distintas resulta demasiado exigente. Se informa también contra la dispersión nula (`results/robustez.json`). La conclusión no cambia: S2 obtiene 0,61 y S3 falla en la reserva.
+- DSR preregistrado, con dispersión real entre ensayos: S1 0,00; S2 0,00; S3 0,96; S4 0,00; S5 0,00.
+- S1 pondera por volatilidad inversa. S5 reparte un tercio por activo sin escalar la cartera y cobra 8 pb a los tres. S3 excluye los perpetuos cuyo nombre no coincide con el del mercado al contado (por ejemplo, `1000PEPE`). Nada de esto estaba escrito.
+- La reserva se debía mirar una sola vez. Los diagnósticos de `robustness.py` la volvieron a usar, así que quedó gastada.
 - La grilla de 24 variantes y las pruebas sin mejores días son posteriores. No deciden nada.

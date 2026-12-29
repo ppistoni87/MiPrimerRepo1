@@ -1,3 +1,5 @@
+> Investigación de un subagente, sin editar. El veredicto final, con prueba propia, está en docs/04-estrategias-y-simulaciones.md.
+
 # Catálogo de estrategias cuantitativas candidatas (USD 1.000, minorista)
 
 Fecha: 2026-12-29. Sin operaciones reales.

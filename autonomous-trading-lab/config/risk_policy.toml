@@ -1,6 +1,6 @@
 # Política de riesgo. La edita una persona. El motor la lee al arrancar, verifica su hash y no puede escribirla.
 version = "0.1.0"
-estado = "borrador"            # el motor solo arranca en vivo con "firmada"
+estado = "borrador"            # informativo; lo que habilita el arranque es la firma separada risk_policy.toml.sig
 
 [capital]
 aislado_usd = 1000             # subcuenta exclusiva; nunca se recarga en forma automática
@@ -8,6 +8,7 @@ retiros = "prohibidos"         # el arranque falla si la clave tiene permiso de 
 margen = "aislado"             # nunca margen cruzado con otros fondos
 
 [exposicion]
+instrumentos_max = 12
 bruto_max = 1.0                # veces el capital; 1.5 recién después de G4
 por_instrumento_max = 0.35     # solo BTC y ETH
 por_altcoin_long_max = 0.15
@@ -23,17 +24,25 @@ perdida_semanal = 0.07         # cerrar y esperar al lunes
 caida_reduce = 0.12            # desde el máximo: mitad de riesgo
 caida_mata = 0.25              # desde el máximo: cerrar todo, exige rearmado manual
 capital_minimo_usd = 600       # fin del experimento
+rearmados_max = 2
 
 [orden]
 nocional_max_usd = 350
-por_minuto_max = 6
-por_dia_max = 40
+por_minuto_max = 30            # 12 entradas + 12 stops + margen
+por_dia_max = 150              # 12 instrumentos, 3 reintentos, stops y cierres
 desvio_precio_max = 0.005      # contra el medio del libro
 dato_viejo_max_seg = 5
 reloj_desvio_max_ms = 500
 
+[stop]                         # residente en el exchange, siempre reduce_only
+vol_diaria_multiplo = 4
+distancia_min = 0.08
+distancia_max = 0.25
+confirmacion_max_seg = 10
+
 [watchdog]
 latido_seg = 15
-cancelar_todo_seg = 60         # contador en el exchange, si existe
-cerrar_todo_seg = 300
+motor_se_detiene_seg = 120     # sin acuse del watchdog, el motor cierra y pasa a Muerto
+cerrar_todo_seg = 180          # sin latido del motor, el watchdog cierra. Siempre mayor que el anterior
+corte_exchange_seg = 60        # armado solo con entradas pendientes
 desconexion_humana_max_dias = 7    # sin confirmación de una persona, el motor cierra y espera

@@ -8,10 +8,10 @@ Funciones en `sim/validation.py`: `dsr`, `pbo`, `boot`. Motor de referencia en `
 
 | Puerta | Condición (se cumplen todas) |
 |---|---|
-| G1 Backtest | Sharpe neto > 0 con costos 2x; DSR >= 0,95 con N real; PBO <= 0,10 si hubo selección; mayoría de años positivos; positiva sin sus 10 mejores días |
-| G2 Reserva | Una sola apertura. Sharpe > 0 y caída máxima dentro del percentil 95 del bootstrap |
-| G3 Paper | 60 días y 100 órdenes; costo real <= 1,5 veces el modelado; 0 órdenes sin gate; 0 diferencias de conciliación abiertas; simulacros de kill switch superados |
-| G4 Capital mínimo | 90 días con riesgo a la mitad; retorno dentro del intervalo 5-95 del bootstrap; firma de una persona |
+| G1 Backtest | Con topes, stops, cortes y mínimos de `risk_policy.toml`. Sharpe neto > 0 con costos 2x; DSR >= 0,95 con N real; PBO <= 0,10 si hubo selección; mayoría de años positivos; positiva quitando 10 mejores y 10 peores días, y sin su mejor activo |
+| G2 Reserva | Al menos 6 meses de datos posteriores al 1/12/2026 que nadie miró. Una sola apertura. Sharpe > 0 y caída máxima dentro del percentil 95 del bootstrap |
+| G3 Paper | 60 días, en paralelo con G2. Todos los rebalanceos previstos; 100 órdenes sumando las de prueba; costo estimado contra el libro real <= 1,5 veces el modelado; 0 órdenes sin gate; 0 diferencias de conciliación abiertas; simulacros superados |
+| G4 Capital mínimo | Exige G2 y G3. 90 días con riesgo a la mitad; costo real <= 1,5 veces el modelado; retorno dentro del intervalo 5-95 del bootstrap; firma de una persona |
 
 G3 valida ejecución y costos, no ventaja: con Sharpe 1 hacen falta 2,7 años para rechazar el azar al 95%. No presentar un paper positivo como prueba de alfa.
 

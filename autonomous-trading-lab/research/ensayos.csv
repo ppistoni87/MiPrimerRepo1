@@ -1,0 +1,30 @@
+id,fecha,origen,sharpe_exploracion,pasa
+E001,2026-12-29,S1 tendencia (docs/preregistro.md),0.0660,no
+E002,2026-12-29,S2 momentum transversal (docs/preregistro.md),0.6965,no
+E003,2026-12-29,S3 carry funding (docs/preregistro.md),3.9748,no
+E004,2026-12-29,S4 reversión 1d (docs/preregistro.md),-2.6627,no
+E005,2026-12-29,S5 tendencia intradía (docs/preregistro.md),-2.0963,no
+E006,2026-12-29,"variante posterior de S1, ventanas (3,)",-0.1925,no
+E007,2026-12-29,"variante posterior de S1, ventanas (5,)",0.2731,no
+E008,2026-12-29,"variante posterior de S1, ventanas (7,)",0.0154,no
+E009,2026-12-29,"variante posterior de S1, ventanas (10,)",0.2807,no
+E010,2026-12-29,"variante posterior de S1, ventanas (14,)",0.9381,no
+E011,2026-12-29,"variante posterior de S1, ventanas (21,)",0.1395,no
+E012,2026-12-29,"variante posterior de S1, ventanas (28,)",0.6854,no
+E013,2026-12-29,"variante posterior de S1, ventanas (42,)",0.4180,no
+E014,2026-12-29,"variante posterior de S1, ventanas (56,)",0.5131,no
+E015,2026-12-29,"variante posterior de S1, ventanas (90,)",0.0018,no
+E016,2026-12-29,"variante posterior de S1, ventanas (3, 28)",0.3206,no
+E017,2026-12-29,"variante posterior de S1, ventanas (3, 56)",0.2333,no
+E018,2026-12-29,"variante posterior de S1, ventanas (3, 90)",-0.0937,no
+E019,2026-12-29,"variante posterior de S1, ventanas (7, 28)",0.3512,no
+E020,2026-12-29,"variante posterior de S1, ventanas (7, 56)",0.1410,no
+E021,2026-12-29,"variante posterior de S1, ventanas (7, 90)",0.3818,no
+E022,2026-12-29,"variante posterior de S1, ventanas (14, 28)",0.9583,no
+E023,2026-12-29,"variante posterior de S1, ventanas (14, 56)",0.9098,no
+E024,2026-12-29,"variante posterior de S1, ventanas (14, 90)",0.7773,no
+E025,2026-12-29,"variante posterior de S1, ventanas (21, 28)",0.6727,no
+E026,2026-12-29,"variante posterior de S1, ventanas (21, 56)",0.2525,no
+E027,2026-12-29,"variante posterior de S1, ventanas (21, 90)",0.3242,no
+E028,2026-12-29,"variante posterior de S1, ventanas (7, 28, 90)",0.0660,no
+E029,2026-12-29,"variante posterior de S1, ventanas (5, 21, 60)",0.0308,no

@@ -26,11 +26,11 @@ IBKR no sirve para este experimento tal como está planteado. Con USD 1.000 no h
 
 Kalshi queda excluida: un juzgado porteño ordenó su bloqueo en diciembre de 2026.
 
-**PSAV no es un aval.** El registro no significa que la CNV supervise los derivados. No encontré una norma que prohíba a un residente operar perpetuos por cuenta propia.
+**PSAV no es un aval.** El registro no significa que la CNV supervise los derivados. No encontré una norma que prohíba a un residente operar perpetuos por cuenta propia. Tampoco una que lo autorice en forma expresa: la excepción a título personal habla de intercambiar criptoactivos, no de derivados.
 
 **"Sin deuda" no está garantizado por contrato en ningún lado.** Lo sostiene el diseño: subcuenta con solo el capital experimental, margen aislado, apalancamiento bruto de 1x, sin préstamos ni opciones vendidas, y tarjeta o cuenta bancaria sin débito automático vinculado.
 
-**La regla de USD 25.000 para day trading ya no existe.** La SEC aprobó su reemplazo en abril de 2026. Sobrevive el mínimo de USD 2.000 para margen y ventas en corto. Mucho contenido en internet sigue desactualizado.
+**La regla de USD 25.000 para day trading fue reemplazada.** La SEC aprobó el cambio en abril de 2026, rige desde junio y los brokers tienen hasta octubre de 2027 para adaptarse. Sobrevive el mínimo de USD 2.000 para margen y ventas en corto. Mucho contenido en internet sigue desactualizado.
 
 ## Fondeo de USD 1.000
 
